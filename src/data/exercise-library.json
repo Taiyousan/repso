@@ -10478,8 +10478,8 @@
   },
   {
     "slug": "machine-hip-thrust",
-    "name": "Hip thrust à la machine",
-    "nameEn": "Machine Hip Thrust",
+    "name": "Hip thrust à la machine (glute trainer)",
+    "nameEn": "Machine Hip Thrust (Glute Trainer)",
     "primaryMuscles": ["glutes"],
     "secondaryMuscles": ["hamstrings", "quadriceps"],
     "equipment": "machine",
