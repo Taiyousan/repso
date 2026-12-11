@@ -10477,6 +10477,28 @@
     "isEssential": true
   },
   {
+    "slug": "machine-hip-thrust",
+    "name": "Hip thrust à la machine",
+    "nameEn": "Machine Hip Thrust",
+    "primaryMuscles": ["glutes"],
+    "secondaryMuscles": ["hamstrings", "quadriceps"],
+    "equipment": "machine",
+    "category": "strength",
+    "force": "push",
+    "level": "beginner",
+    "mechanic": "compound",
+    "instructions": [
+      "Assieds-toi sur la machine, le haut du dos appuyé contre le dossier et le boudin calé sur les hanches. Pieds à plat, écartés de la largeur des hanches.",
+      "Pousse dans les talons pour monter les hanches jusqu’à aligner le buste et les cuisses, en serrant fort les fessiers.",
+      "Marque une courte pause en haut, menton rentré et bassin légèrement basculé vers l’arrière.",
+      "Redescends lentement sans reposer complètement la charge, puis enchaîne."
+    ],
+    "instructionsLanguage": "fr",
+    "images": ["Barbell_Hip_Thrust/0.jpg", "Barbell_Hip_Thrust/1.jpg"],
+    "trackingType": "weight_reps",
+    "isEssential": true
+  },
+  {
     "slug": "kettlebell-figure-8",
     "name": "Huit au kettlebell",
     "nameEn": "Kettlebell Figure 8",
